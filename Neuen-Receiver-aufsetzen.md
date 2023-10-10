@@ -1,5 +1,5 @@
 ### Generelle Infos
-Diese Anleitung geht davon aus, dass der neue Host ein Raspberry ist. Auf andere Geräte/Betriebssysteme ist Sie in verändertet Form anzuwenden.
+Diese Anleitung geht davon aus, dass der neue Receiver ein Raspberry ist. Auf andere Geräte/Betriebssysteme ist Sie in verändertet Form anzuwenden.
 
 ### Einrichten von Linux
 Das erste Einrichten ist dem Nutzer überlassen. Wichtig ist nur, dass der Nutzer "adm-lokal" heißt, da dies ansonsten zu Fehlern in den Skripts führen kann.
@@ -24,5 +24,5 @@ Währenddessen öffnen wir den mit Linux mitglieferten Chromium-Browser. Hier ge
 
 ### Fehlerquellen
 Um Fehler besser auffindig machen zu können erstellt jedes Skript eine Log-Datei mit zugehörigen Zeitstempeln.
-#### Ordner wurde nicht gefunden
+#### Skript wurde nicht gefunden
 Zeigt der deploy.log Log an, dass der Ordner/das Skript nicht gefunden wurde liegt das daran, dass der Pfad zum startup.sh Skript nicht gleich `/home/adm-lokal/ovg-display/ovg-display/scripts/startup.sh`. Jegliche Unterschiede vom tatsächlichen Pfad zu diesem Idealpfad müssen in crontab und den startup.sh und browserstart.sh Skripten angepasst werden.
