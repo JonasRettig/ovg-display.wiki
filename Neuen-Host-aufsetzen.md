@@ -43,5 +43,5 @@ Währenddessen öffnen wir den mit Linux mitglieferten Chromium-Browser. Hier ge
 Um Fehler besser auffindig machen zu können erstellt jedes Skript eine Log-Datei mit zugehörigen Zeitstempeln.
 #### Falscher PATH
 Sollte der deploy.log Log sich darüber beschweren, dass npm nicht benutzt werden kann, liegt das daran, dass die PATH-Variable im startup.sh Skript falsch ist. Um dies zu beheben öffnen wir ein Terminal und geben hier `$PATH` ein. Den Output dieses Befehls setzen wir anstelle des bestehenden PATHS im startup.sh Skript ein.
-#### Ordner wurde nicht gefunden
+#### Ordner/Skript wurde nicht gefunden
 Zeigt der deploy.log Log an, dass der Ordner/das Skript nicht gefunden wurde liegt das daran, dass der Pfad zum startup.sh Skript nicht gleich `/home/adm-lokal/ovg-display/ovg-display/scripts/startup.sh`. Jegliche Unterschiede vom tatsächlichen Pfad zu diesem Idealpfad müssen in crontab und den startup.sh und browserstart.sh Skripten angepasst werden.
