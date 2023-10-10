@@ -31,6 +31,9 @@ Crontab bietet in Linux die Möglichkeit verschiedene Dinge zeitlich zu automati
 
 Nun ist der crontab eingesetzt.
 
+### Wetter aktivieren
+Um das Wetter zu aktivieren benötigen wir einen API-Key von [OpenWeather](https://home.openweathermap.org/users/sign_in). Hier muss man sich einmak registrieren umd die One Call API 3.0 aktivieren. Hierzu beötigt man legitime Kreditkartendetails, bezahlt werden muss jedoch erst ab 1000 Abrufen pro Tag. Wir können den Schlüssel auch auf maximal 1000 Abrufe pro Tag begrenzen um dem auf jeden Fall aus dem Weg zu gehen. Den API-Schlüssel schreiben wir nun in die .env.template Datei im Repo und benennen diese zu .env um.
+
 ### erste Installation
 Wir öffnen wieder das Terminal und navigieren mit dem Befehl `cd /home/adm-lokal/ovg-display/ovg-display/scripts` zu den Skripts des Repos. Hier lassen wir mit dem Befehl `bash startup.sh` die Installation des Webservers starten.
 
