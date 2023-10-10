@@ -14,7 +14,9 @@ Danach können wir Node installieren. Das Projekt nutzt Node 20.7.0, welches wir
 Ob das ganze Unterfangen erfolgreich war lässt sich mit `node -v` überprüfen, welches die genutzte Node Version zurückgeben sollte.
 
 ### Repo Clonen
+Um das Projekt zu nutzen müssen wir erst das Repository auf unseren Host clonen. Die Anleitung macht dies mit SSH, auch hier ist wieder jede andere Methode die zum Erfolg führt valide.
 #### SSH
+Zuerst erstellen wir ein neues SSH-Schlüsselpaar um uns bei GitHub zu identifizieren. Diese Keys erstellen wir mit dem Befehl `ssh-keygen`
 #### Ordnerstruktur
 
 ### Crontab aufsetzen
