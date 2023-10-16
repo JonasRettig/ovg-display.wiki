@@ -4,6 +4,10 @@ Diese Anleitung geht davon aus, dass der neue Receiver ein Raspberry ist. Auf an
 ### Einrichten von Linux
 Das erste Einrichten ist dem Nutzer überlassen. Wichtig ist nur, dass der Nutzer "adm-lokal" heißt, da dies ansonsten zu Fehlern in den Skripts führen kann.
 
+### Automatischen Schlaf Ausstellen
+Da das Gerät nicht nach 10 Minuten in einen Schlafmodus fallen soll deaktivieren wir diesen. Um dies zu tun öffnen wir im Terminal die Datei `lightdm.conf` mit dem Befehl `sudo nano /etc/lightdm/lightdm.conf`. In dieser Datei suchen wir die Zeile `xserver-command=X`, welche mit einem `#` auskommentiert ist. Diesen `#` entfernen wir und fügen hinter das X die Befehle `-s 0 -p 0 -dpms` ein, sodass die ganze Zeile wie folgt aussieht `xserver-command=X -s 0 -p 0 -dpms`. Um unsere Änderungen anzuwenden starten wir den Raspberry einmal neu.
+
+
 ### Repo Clonen
 Um das Projekt zu nutzen müssen wir erst das Repository auf unseren Receiver clonen. Die Anleitung macht dies mit SSH, auch hier ist wieder jede andere Methode die zum Erfolg führt valide.
 #### SSH
