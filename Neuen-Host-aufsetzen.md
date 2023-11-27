@@ -2,7 +2,7 @@
 Diese Anleitung geht davon aus, dass der neue Host ein Raspberry ist. Auf andere Geräte/Betriebssysteme ist Sie in verändertet Form anzuwenden.
 
 ### Einrichten von Linux
-Das erste Einrichten ist dem Nutzer überlassen. Wichtig ist nur, dass der Nutzer "adm-lokal" heißt, da dies ansonsten zu Fehlern in den Skripts führen kann.
+Das erste Einrichten ist dem Nutzer überlassen. Wichtig ist nur, dass der Nutzer "adm-lokal" heißt, da dies ansonsten zu Fehlern in den Skripts führen kann. Zudem ist es wichtig, dass SSH aktiviert ist. Gehen Sie hierzu in die Raspberry Pi-Konfiguration und aktivieren Sie im Tab "Schnittstellen" den SSH-Port.
 
 ### Automatischen Schlaf Ausstellen
 Da das Gerät nicht nach 10 Minuten in einen Schlafmodus fallen soll deaktivieren wir diesen. Um dies zu tun öffnen wir im Terminal die Datei `lightdm.conf` mit dem Befehl `sudo nano /etc/lightdm/lightdm.conf`. In dieser Datei suchen wir die Zeile `xserver-command=X`, welche mit einem `#` auskommentiert ist. Diesen `#` entfernen wir und fügen hinter das X die Befehle `-s 0 -p 0 -dpms` ein, sodass die ganze Zeile wie folgt aussieht: `xserver-command=X -s 0 -p 0 -dpms`. 
@@ -32,7 +32,7 @@ Innerhalb des .SSH Ordners gibt es zwei Dateien, einmal den Privaten Schlüssel 
 Um das Repo zu clonen erstllen wir erst einmal im Benutzerordner einen Ordner namens `ovg-display`. Nun öffnen wir ein Terminal und navigieren mit dem Befehl `cd /home/adm-lokal/ovg-display` zu dem gerade erstellten Ordner. Im Terminal geben wir nun den folgenden Befehl ein um das Repo mit dem gerade erstellten SSH-Key zu clonen `git clone git@github.com:JonasRettig/ovg-display.git`. Nachdem der Download durchgelaufen ist sind alle Dateien des Repos auf unserer Festplatte.
 
 ### Crontab aufsetzen
-Crontab bietet in Linux die Möglichkeit verschiedene Dinge zeitlich zu automatisieren. Wir nutzten crontab um den "richtigen" Stand der PIs bei einem Neustart wiederherzustellen und Abends und Morgens den Server zu stoppen bzw. zu starten. Dies muss jedoch erst eingerichtet werden. Wir öffnen um dies zu tun ein neues Terminal und geben hier `crontab -e` ein. In dem nun öffnenden Texteditor geben wir den Code aus der [crontabsetup.md](https://github.com/JonasRettig/ovg-display/blob/main/scripts/crontabsetup.md) ein. Nachdem der Code eingefügt wurde drücken wir STRG + X um die Änderungen zu speichern und geben danach Y ein und bestätigen dies mit Enter um unsere Aktionen zu bestätigen.
+Crontab bietet in Linux die Möglichkeit verschiedene Dinge zeitlich zu automatisieren. Wir nutzten crontab um den "richtigen" Stand der PIs bei einem Neustart wiederherzustellen und Abends den Server zu stoppen. Dies muss jedoch erst eingerichtet werden. Wir öffnen um dies zu tun ein neues Terminal und geben hier `crontab -e` ein. In dem nun öffnenden Texteditor geben wir den Code aus der [crontabsetup.md](https://github.com/JonasRettig/ovg-display/blob/main/scripts/crontabsetup.md) ein. Nachdem der Code eingefügt wurde drücken wir STRG + X um die Änderungen zu speichern und geben danach Y ein und bestätigen dies mit Enter um unsere Aktionen zu bestätigen.
 
 Nun ist der crontab eingesetzt.
 
