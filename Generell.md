@@ -6,7 +6,7 @@ Um die Pis zum Laufen zu bekommen müssen die an den Strom angeschlossen werden 
 Fordern die PIs eine Anmeldung so sind die Zugangsdaten im Passwortsafe zu finden. Kleiner Tipp: @-Zeichen macht man unter Debian mit der Tastenkombination „Strg + Shift + U + 4 + 0“. Dieses Passwort wird auch bei SSH-Verbindungen benötigt.
 
 ### SSH
-Beide Geräte sind so eingerichtet das durch das Skript `disableDevices.sh` beim Gerätestart alle Ports der PIs deaktiviert werden. So sind diese nur über SSH zu erreichen. Hierzu muss auf einem Gerät im Freifunk-Netzwerk ein Terminal geöffnet werden. Hier muss nun `ssh adm-lokal@_IP-Adresse_` eingegeben werden. Bestätigen Sie die Anmeldung mit dem Passwort aus dem Passwortsafe. Die IP-Adressen können Sie dieser Tabelle entnehmen:
+Beide Geräte sind so eingerichtet das durch das Skript `disableDevices.sh` beim Gerätestart alle Ports der PIs deaktiviert werden. So sind diese nur über SSH zu erreichen. Hierzu muss auf einem Gerät im Freifunk-Netzwerk ein Terminal geöffnet werden. Hier muss nun `ssh adm-lokal@IP-Adresse` eingegeben werden. Bestätigen Sie die Anmeldung mit dem Passwort aus dem Passwortsafe. Die IP-Adressen können Sie dieser Tabelle entnehmen:
 
 | Gerät    | IP |
 |----------|----|
