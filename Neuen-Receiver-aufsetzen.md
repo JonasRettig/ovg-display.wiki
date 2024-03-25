@@ -1,5 +1,5 @@
 ### Generelle Infos
-Diese Anleitung geht davon aus, dass der neue Receiver ein Raspberry ist. Auf andere Geräte/Betriebssysteme ist Sie in verändertet Form anzuwenden.
+Diese Anleitung geht davon aus, dass der neue Receiver ein Raspberry ist. Auf andere Geräte/Betriebssysteme ist Sie in verändertet Form anzuwenden. Momentan ist kein Reciever in Nutzung, diese Anleitung erklärt aber wie man ihn aufsetzen würde. Sollte eine Reciever aufgesetzt werden muss auch die Generell.md bearbeitet werden, eine Version die Reciever behandelt sollte sich in der Versionshistorie finden lassen.
 
 ### Einrichten von Linux
 Das erste Einrichten ist dem Nutzer überlassen. Wichtig ist nur, dass der Nutzer "adm-lokal" heißt, da dies ansonsten zu Fehlern in den Skripts führen kann. Zudem ist es wichtig, dass SSH aktiviert ist. Gehen Sie hierzu in die Raspberry Pi-Konfiguration und aktivieren Sie im Tab "Schnittstellen" den SSH-Port.

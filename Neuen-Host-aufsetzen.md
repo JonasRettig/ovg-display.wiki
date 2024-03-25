@@ -23,6 +23,7 @@ Ob das ganze Unterfangen erfolgreich war lässt sich mit `node -v` überprüfen,
 
 ### Repo Clonen
 Um das Projekt zu nutzen müssen wir erst das Repository auf unseren Host clonen. Die Anleitung macht dies mit SSH, auch hier ist wieder jede andere Methode die zum Erfolg führt valide.
+
 #### SSH
 Zuerst erstellen wir ein neues SSH-Schlüsselpaar um uns bei GitHub zu identifizieren. Diese Keys erstellen wir mit dem Befehl `ssh-keygen`. Wenn gewünscht können hier Keyphrases erstellt werden, diese sind jedoch nicht notwendig. Nach Erstellen der Keys sind diese im .SSH Ordner des Benutzers gespeichert. Eventuell müssen um diesen zu finden im Dateienbrowser noch versteckte Dateien angezeigt werden. 
 
